@@ -1,5 +1,11 @@
-Youtube Link: https://www.youtube.com/watch?v=X1BkkLxh45g
+YouTube Link: https://www.youtube.com/watch?v=X1BkkLxh45g
 This video file is a general video of the game where we first play on hard mode from the main menu and then on easy mode after dying one time and end after playing for a while.
+
+YouTube link small meteor destruction: https://www.youtube.com/watch?v=aNe7MvUjst0
+This video showcases the destruction of a small meteor and the rise in score after it is destroyed increase by 10
+
+YouTube link large meteor destruction: https://www.youtube.com/watch?v=VcH5Imieqlc
+This video showcases the destruction of a large meteor taking about 5 shots to destroy and giving 50 points of score
 
 Pictures:
 ![IMG_6281](https://github.com/user-attachments/assets/c7518e5d-34f9-41fe-b37d-799ad462c7c9)
