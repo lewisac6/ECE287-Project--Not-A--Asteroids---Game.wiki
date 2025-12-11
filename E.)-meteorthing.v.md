@@ -1,0 +1,1 @@
+The main idea behind this module is that it uses a random generation via LFSR to generate a meteor of a random size between 5 sizes of XS, S, M, L, XL as well as controlling where the meteors spawn on the five lanes. Finally, this also controls the speed at which the meteors move depending on if the hard witch key is pressed or the easy mode key is pressed.
