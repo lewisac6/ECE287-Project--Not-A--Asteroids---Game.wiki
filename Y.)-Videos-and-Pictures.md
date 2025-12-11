@@ -9,7 +9,7 @@ This video showcases the destruction of a large meteor taking about 5 shots to d
 
 Pictures:
 ![IMG_6281](https://github.com/user-attachments/assets/c7518e5d-34f9-41fe-b37d-799ad462c7c9)
-This image above it the image of the UI designed in Verilog that showcases the game over screen after the player hits 0 life points and showcases the option to restart and has the score for that round in the top left corner.
+This image above is the image of the UI designed in Verilog that showcases the game over screen after the player hits 0 life points and showcases the option to restart and has the score for that round in the top left corner.
 ![IMG_6285](https://github.com/user-attachments/assets/a06cf38b-cad6-4e47-b130-66fc8e6626f5)
-
+The image shown above is the actual gameplay of the game having the UI showcase the total score a player has in the tope left and the current life point in the top right of the screen. The overall overlay has about 5 meteors falling at a time (The diamond shape objects) and one player controlling a ship (the blue and green object)
 ![IMG_6282](https://github.com/user-attachments/assets/e4de21d9-67c9-4920-be4b-3a070672498c)
