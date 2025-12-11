@@ -1,0 +1,1 @@
+This file contains the information for creating the sprite of the ship and the overall sprite movement around the game field, so it feels smooth and not clunky when maneuvering.
