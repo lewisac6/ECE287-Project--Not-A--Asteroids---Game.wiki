@@ -2,3 +2,8 @@ Youtube Link: https://www.youtube.com/watch?v=X1BkkLxh45g
 
 
 Pictures:
+![IMG_6281](https://github.com/user-attachments/assets/c7518e5d-34f9-41fe-b37d-799ad462c7c9)
+
+![IMG_6285](https://github.com/user-attachments/assets/a06cf38b-cad6-4e47-b130-66fc8e6626f5)
+
+![IMG_6282](https://github.com/user-attachments/assets/e4de21d9-67c9-4920-be4b-3a070672498c)
