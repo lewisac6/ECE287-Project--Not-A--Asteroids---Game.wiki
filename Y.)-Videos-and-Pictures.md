@@ -1,5 +1,5 @@
 Youtube Link: https://www.youtube.com/watch?v=X1BkkLxh45g
-
+This video file is a general video of the game where we first play on hard mode from the main menu and then on easy mode after dying one time and end after playing for a while.
 
 Pictures:
 ![IMG_6281](https://github.com/user-attachments/assets/c7518e5d-34f9-41fe-b37d-799ad462c7c9)
