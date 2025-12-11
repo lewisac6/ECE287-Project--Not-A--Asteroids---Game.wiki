@@ -1,0 +1,5 @@
+For our game there are quite a few of improvements we have for the game should it be worked on anymore. For one I believe we could improve the overall controls from being used on a FPGA board with the key buttons and the switches to either a keyboard or a ps2 controller to make ease of the cardinal directions movement and the shooting being on an actual button rather than another switch.
+
+Another improvement that we would like to make in the future is the overall movement of the asteroids themselves. right now, they spawn at a rate of at least 4 on screen at a time up to 5 at time, we would like to increase this number and also the overall movement of the asteroids from falling just straight down in 5 distinct paths to instead falling diagonally as well which would make the overall gameplay much more immersive and difficult.
+
+The final improvement we would make in the future would be a small change to the overall look of the asteroids and the player ship model to make the game look more fluid and a little more interesting.
