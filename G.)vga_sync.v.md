@@ -1,0 +1,1 @@
+This file is the base level of the VGA that the top level instantizes to control the VGA and also contains all the info for the VGA to run the overall game.
