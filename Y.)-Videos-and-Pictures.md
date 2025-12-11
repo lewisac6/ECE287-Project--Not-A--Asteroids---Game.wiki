@@ -13,3 +13,4 @@ This image above is the image of the UI designed in Verilog that showcases the g
 ![IMG_6285](https://github.com/user-attachments/assets/a06cf38b-cad6-4e47-b130-66fc8e6626f5)
 The image shown above is the actual gameplay of the game having the UI showcase the total score a player has in the tope left and the current life point in the top right of the screen. The overall overlay has about 5 meteors falling at a time (The diamond shape objects) and one player controlling a ship (the blue and green object)
 ![IMG_6282](https://github.com/user-attachments/assets/e4de21d9-67c9-4920-be4b-3a070672498c)
+This image shown above is the title screen UI showing the title of the game and also the options of the player to either hit key1 to start and begin the standard easy mode or to hit key2 and begin the hard mode of the game where the meteors fall faster than usual.
